@@ -47,7 +47,7 @@ function generateDay4Blog() {
 
                 <h2 class="font-serif text-3xl font-bold text-brandGreen mt-16 mb-6">3. The "Life Memory Box" Concept</h2>
                 <p class="text-slate-600 leading-relaxed mb-8">
-                    For high-end B2B clients catering to life’s milestones—weddings, christenings, graduations, or religious rites—the packaging becomes a sanctuary for memories. Our <strong>Life Memory Collection</strong> utilizes archival-quality materials like premium faux leather, FSC-certified textured papers, and custom compartment layouts designed to hold more than just a product; they hold a story.
+                    For high-end B2B clients catering to life’s milestones—weddings, christenings, graduations, or religious rites—the packaging becomes a sanctuary for memories. Our <strong>Life Memory Collection</strong> utilizes archival-quality materials like premium faux leather, textured papers, and custom compartment layouts designed to hold more than just a product; they hold a story.
                 </p>
 
                 <blockquote class="bg-brandGreen-dark text-white p-10 rounded-2xl my-12 relative overflow-hidden">

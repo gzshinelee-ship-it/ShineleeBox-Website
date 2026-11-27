@@ -6,7 +6,7 @@ const products = [
         name: "Custom Eco-friendly Breathable Paper Miswak Sleeve",
         image: "https://sc02.alicdn.com/kf/A591bec9e74a54e2f9db31b855e7e7a84f.png",
         description: "A professional, hygienic ritual solution for Miswak. Our patented breathable paper structure ensures freshness while maintaining a luxury religious aesthetic.",
-        features: ["Patented Breathable Structure", "FSC Certified Paper", "Gold Foil Religious Branding", "Moisture-Wicking Interior"],
+        features: ["Patented Breathable Structure", "Paper", "Gold Foil Religious Branding", "Moisture-Wicking Interior"],
         specs: { material: "Textured Breathable Paper", finishing: "Gold Foil / UV Spot", size: "Customizable to fit standard Miswak", moq: "500 pcs" }
     },
     {

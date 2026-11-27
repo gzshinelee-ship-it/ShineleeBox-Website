@@ -29,7 +29,7 @@ function generateCosmeticBlog() {
                 <ul class="list-disc pl-6 space-y-2">
                     <li><strong>High-Density EVA:</strong> Best for securing heavy glass perfume bottles.</li>
                     <li><strong>Sponge with Velvet:</strong> Provides a soft, premium feel for jewelry and high-end makeup.</li>
-                    <li><strong>Custom Paper Trays:</strong> An eco-friendly, FSC-certified option for sustainable beauty brands.</li>
+                    <li><strong>Custom Paper Trays:</strong> An eco-friendly, option for sustainable beauty brands.</li>
                 </ul>
 
                 <h2 class="font-serif text-2xl font-bold text-brandGreen mt-12 mb-4">3. Finishing: The "Luxury Touch"</h2>

@@ -9,15 +9,6 @@ const blogs = [
         image: 'https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=80'
     },
     {
-        id: 'day-2-fsc-certified-packaging-usa-ddp',
-        date: '2026-06-20',
-        category: 'B2B Logistics',
-        title: 'FSC Certified Manufacturing & USA DDP: Simplifying Cross-Border Packaging Sourcing',
-        excerpt: 'How ShineleeBox combines sustainable forest management with seamless Delivered Duty Paid (DDP) logistics to serve the North American market.',
-        author: 'Nicole Wu',
-        image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80'
-    },
-    {
         id: 'day-3-religious-gift-packaging-cultural-respect',
         date: '2026-06-21',
         category: 'Cultural Design',

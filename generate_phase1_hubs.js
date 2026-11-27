@@ -74,7 +74,7 @@ function collectionPage(config) {
                 <div class="mt-8 flex flex-wrap gap-3 text-[10px] font-bold uppercase tracking-widest">
                     <span class="border border-brandGold/40 px-4 py-2">Free dieline</span>
                     <span class="border border-brandGold/40 px-4 py-2">5–7 day sampling</span>
-                    <span class="border border-brandGold/40 px-4 py-2">FSC options</span>
+
                 </div>
             </div>
         </section>

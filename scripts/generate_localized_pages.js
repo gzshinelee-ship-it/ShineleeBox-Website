@@ -13,7 +13,7 @@ const common = {
     process: 'Envíenos una imagen conceptual generada con IA, un boceto o una referencia. Nuestro equipo evalúa la viabilidad, desarrolla la estructura, los materiales y el inserto, y prepara una muestra física para comprobar el aspecto, el ajuste y la experiencia de apertura antes de la producción.',
     processNote: 'Si la imagen de IA contiene uniones, formas o acabados imposibles, proponemos ajustes fabricables manteniendo la dirección creativa.',
     factsTitle: 'Datos de compra',
-    facts: ['MOQ general desde 50 unidades; algunos diseños requieren más.', 'Muestra personalizada gratuita: normalmente 5–7 días.', 'Producción estándar: normalmente 20–25 días tras la aprobación.', 'Logotipo, tamaño, color, estructura e inserto personalizables.', 'Fábrica de origen en Panyu, Guangzhou; certificaciones BSCI y FSC.'],
+    facts: ['MOQ general desde 50 unidades; algunos diseños requieren más.', 'Muestra personalizada gratuita: normalmente 5–7 días.', 'Producción estándar: normalmente 20–25 días tras la aprobación.', 'Logotipo, tamaño, color, estructura e inserto personalizables.', 'Fábrica de origen en Panyu, Guangzhou; certificaciones BSCI.'],
     faqTitle: 'Preguntas frecuentes',
     cta: 'Solicitar presupuesto', ctaLead: 'Envíenos medidas, cantidad, concepto o arte y país de destino. Respondemos a consultas cualificadas en 2 horas.',
     footer: 'Fabricación de envases rígidos personalizados para marcas globales.',
@@ -29,7 +29,7 @@ const common = {
     process: 'أرسل لنا صورة مفهوم مولّدة بالذكاء الاصطناعي أو رسماً أو مرجعاً. يراجع فريقنا قابلية التصنيع ويطوّر الهيكل والخامات والبطانة الداخلية، ثم يصنع عينة فعلية لاختبار الشكل وملاءمة المنتج وتجربة الفتح قبل الإنتاج.',
     processNote: 'إذا احتوت صورة الذكاء الاصطناعي على وصلات أو أشكال أو تشطيبات غير قابلة للتنفيذ، نقترح تعديلات عملية مع الحفاظ على الاتجاه الإبداعي.',
     factsTitle: 'معلومات الشراء',
-    facts: ['الحد الأدنى العام يبدأ من 50 قطعة، وقد تتطلب بعض التصاميم كمية أكبر.', 'عينة مخصصة مجانية خلال 5–7 أيام عادةً.', 'الإنتاج القياسي خلال 20–25 يوماً عادةً بعد الموافقة.', 'إمكانية تخصيص الشعار والمقاس واللون والهيكل والبطانة.', 'مصنع مباشر في بانيو، قوانغتشو، حاصل على BSCI وFSC.'],
+    facts: ['الحد الأدنى العام يبدأ من 50 قطعة، وقد تتطلب بعض التصاميم كمية أكبر.', 'عينة مخصصة مجانية خلال 5–7 أيام عادةً.', 'الإنتاج القياسي خلال 20–25 يوماً عادةً بعد الموافقة.', 'إمكانية تخصيص الشعار والمقاس واللون والهيكل والبطانة.', 'مصنع مباشر في بانيو، قوانغتشو، حاصل على BSCI.'],
     faqTitle: 'الأسئلة الشائعة',
     cta: 'اطلب عرض سعر', ctaLead: 'أرسل المقاسات والكمية والفكرة أو التصميم وبلد الوجهة. نرد على الاستفسارات المؤهلة خلال ساعتين.',
     footer: 'تصنيع علب هدايا صلبة مخصصة للعلامات التجارية العالمية.',
@@ -86,7 +86,7 @@ function render(key, lang){
 <link rel="alternate" hreflang="en" href="${alternates.en}"><link rel="alternate" hreflang="es" href="${alternates.es}"><link rel="alternate" hreflang="ar" href="${alternates.ar}"><link rel="alternate" hreflang="x-default" href="${alternates.en}">
 <meta property="og:type" content="website"><meta property="og:locale" content="${c.locale}"><meta property="og:title" content="${d.title}"><meta property="og:description" content="${d.description}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="https://www.slpack.net/images/products/CS-007_half-moon-date-gift-box/lifestyle-ramadan-v2.jpg">
 <script type="application/ld+json">${escJson(json)}</script><link rel="stylesheet" href="https://www.slpack.net/assets/localized-pages.css"></head>
-<body><div class="alert">BSCI · FSC · MOQ 50+ · Guangzhou Manufacturer</div><header><a class="brand" href="https://www.slpack.net${c.links[0]}">ShineleeBox<small>${c.eyebrow}</small></a><nav>${nav}</nav><div class="languages"><a href="${alternates.en}">EN</a><a href="${alternates.es}">ES</a><a href="${alternates.ar}">العربية</a></div></header>
+<body><div class="alert">BSCI · MOQ 50+ · Guangzhou Manufacturer</div><header><a class="brand" href="https://www.slpack.net${c.links[0]}">ShineleeBox<small>${c.eyebrow}</small></a><nav>${nav}</nav><div class="languages"><a href="${alternates.en}">EN</a><a href="${alternates.es}">ES</a><a href="${alternates.ar}">العربية</a></div></header>
 <main><section class="hero"><div><span>${c.eyebrow}</span><h1>${d.h1}</h1><p>${d.lead}</p><a class="button" href="https://www.slpack.net${c.links[5]}">${c.cta}</a></div><img src="https://www.slpack.net/images/products/CS-007_half-moon-date-gift-box/lifestyle-ramadan-v2.jpg" alt="${d.h1}" width="1600" height="1200"></section>
 <section class="answer"><strong>${lang==='es'?'Respuesta directa':'إجابة مباشرة'}</strong><p>${d.answer}</p></section>
 <section class="proof">${c.proof.map(x=>`<div>${x}</div>`).join('')}</section>

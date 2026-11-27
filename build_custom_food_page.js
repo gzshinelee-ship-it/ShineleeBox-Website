@@ -285,7 +285,7 @@ function generatePage() {
                             <span class="w-8 h-8 rounded-full bg-brandIvory flex items-center justify-center text-brandGold font-bold text-sm flex-shrink-0">3</span>
                             <div>
                                 <h4 class="text-sm font-bold uppercase tracking-widest text-brandCharcoal mb-2">Food-Safe Assurance</h4>
-                                <p class="text-sm text-brandCharcoal/60 leading-relaxed">Access to food-safe paperboard, FSC certified materials, and premium insert options.</p>
+                                <p class="text-sm text-brandCharcoal/60 leading-relaxed">Access to food-safe paperboard, and premium insert options.</p>
                             </div>
                         </li>
                     </ul>

@@ -2,7 +2,7 @@ const { headTemplate, headerTemplate, footerTemplate } = require('./templates');
 
 function generateLandingPage() {
     const title = "Custom Advent Calendar Packaging Manufacturer | Wholesale for Brands | ShineleeBox";
-    const desc = "Expert manufacturer for custom advent calendar packaging. Supporting luxury beauty, perfume, and chocolate brands with low MOQ 50 pcs, FSC certified materials, and integrated electronics.";
+    const desc = "Expert manufacturer for custom advent calendar packaging. Supporting luxury beauty, perfume, and chocolate brands with low MOQ 50 pcs, and integrated electronics.";
     
     let html = headTemplate(title, desc) + headerTemplate();
 
@@ -43,7 +43,7 @@ function generateLandingPage() {
                         <div class="flex justify-between border-b border-slate-200 pb-2"><span class="font-bold">MOQ:</span><span class="text-slate-500">From 50 PCS</span></div>
                         <div class="flex justify-between border-b border-slate-200 pb-2"><span class="font-bold">Sampling:</span><span class="text-slate-500">5-7 Working Days</span></div>
                         <div class="flex justify-between border-b border-slate-200 pb-2"><span class="font-bold">Days Support:</span><span class="text-slate-500">12 / 24 / 25 / 30 Days</span></div>
-                        <div class="flex justify-between border-b border-slate-200 pb-2"><span class="font-bold">Certifications:</span><span class="text-slate-500">Disney FAMA, BSCI, FSC</span></div>
+                        <div class="flex justify-between border-b border-slate-200 pb-2"><span class="font-bold">Certifications:</span><span class="text-slate-500">Disney FAMA, BSCI</span></div>
                         <div class="flex justify-between border-b border-slate-200 pb-2"><span class="font-bold">Tech Options:</span><span class="text-slate-500">LED, Music, HD Video Screens</span></div>
                         <div class="flex justify-between pb-2"><span class="font-bold">Shipping:</span><span class="text-slate-500">Global DDP (Delivered Duty Paid)</span></div>
                     </div>
@@ -91,7 +91,7 @@ function generateLandingPage() {
                     </div>
                     <div class="border-b border-slate-100 pb-6">
                         <h4 class="font-bold text-brandGreen mb-2">Are your materials eco-friendly?</h4>
-                        <p class="text-slate-500">ShineleeBox is FSC certified. We offer 100% recyclable rigid boards and sustainable specialty papers.</p>
+                        <p class="text-slate-500">We offer 100% recyclable rigid boards and sustainable specialty papers.</p>
                     </div>
                 </div>
             </div>
